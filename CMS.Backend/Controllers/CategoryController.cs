@@ -1,4 +1,10 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿/* 
+ho va ten: Chau Thanh Dat 
+mssv: 2123110035
+ngay tao: 25/05/2026
+version: v.1.0
+*/
+using Microsoft.AspNetCore.Mvc;
 using CMS.Data.Entities; // Kết nối tới lớp dữ liệu bạn vừa tạo
 
 public class CategoryController : Controller

@@ -1,4 +1,10 @@
-﻿using System.Diagnostics;
+﻿/* 
+ho va ten: Chau Thanh Dat 
+mssv: 2123110035
+ngay tao: 25/05/2026
+version: v.1.0
+*/
+using System.Diagnostics;
 using CMS.Backend.Models;
 using CMS.Data.Entities;
 using Microsoft.AspNetCore.Mvc;
