@@ -1,0 +1,38 @@
+﻿/* 
+ho va ten: Chau Thanh Dat 
+mssv: 2123110035
+ngay tao: 25/05/2026
+version: v.1.0
+*/
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
+namespace CMS.Data.Entities
+{
+    public class OrderDetail
+    {
+        [Key]
+        public int Id { get; set; }
+
+        public int OrderId { get; set; }
+
+        public int ProductId { get; set; }
+
+        public int Quantity { get; set; }
+
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal UnitPrice { get; set; } // Giá tại thời điểm mua
+
+        [ForeignKey("OrderId")]
+        public virtual Order? Order { get; set; }
+
+        [ForeignKey("ProductId")]
+        public virtual Product? Product { get; set; }
+    }
+}
+
